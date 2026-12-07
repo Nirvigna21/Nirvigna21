@@ -24,7 +24,7 @@
 class Nirvigna():
 
     def __init__(self):
-        self.role = "Pre-final Year CSE Student @ CMRCET"
+        self.role = "Final Year CSE Student @ CMRCET"
         self.interests = ["AI/ML", "Full Stack", "Open Source"]
         self.learning = ["DSA", "System Design", "Deep Learning"]
         self.open_to = "Internships 🚀"
